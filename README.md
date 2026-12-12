@@ -20,7 +20,7 @@ a C toolchain and [mise](https://mise.jdx.dev/installing-mise.html).
 
 Open a new terminal to load the shell configuration.
 
-Install and authenticate Codex and Claude Code separately.
+Install and authenticate Codex, Claude Code and Antigravity CLI separately.
 
 ## Make changes
 

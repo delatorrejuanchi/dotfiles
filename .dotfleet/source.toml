@@ -6,6 +6,7 @@ exclude = ["LICENSE", "README.md"]
 paths = [
     ".codex/config.toml",
     ".claude/settings.json",
+    ".gemini/antigravity-cli/settings.json",
 ]
 strategy = "merge"
 mode = "0600"
