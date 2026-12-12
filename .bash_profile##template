@@ -1,0 +1,30 @@
+# shellcheck shell=bash
+
+{% if operating_system == "darwin" -%}
+# On macOS, builds and file watchers can inherit a limit of just 256 open
+# files per process. Raise the soft limit toward 8192, respecting the hard
+# limit and preserving any higher allowance.
+_soft=$(ulimit -Sn)
+_target=$(ulimit -Hn)
+if [[ $_target == unlimited || $_target -gt 8192 ]]; then
+    _target=8192
+fi
+if [[ $_soft != unlimited && $_soft -lt $_target ]]; then
+    ulimit -Sn "$_target"
+fi
+unset _soft _target
+
+# At login macOS can reorder PATH. In nested shells restore Homebrew's
+# priority without adding its documentation directories again.
+if [[ ${HOMEBREW_PREFIX:-} == /opt/homebrew ]]; then
+    PATH="$HOMEBREW_PREFIX/bin:$HOMEBREW_PREFIX/sbin:$PATH"
+elif [[ -x /opt/homebrew/bin/brew ]]; then
+    eval "$(/opt/homebrew/bin/brew shellenv bash)"
+fi
+
+# Docker Desktop can install its CLI for this user only.
+[[ -d "$HOME/.docker/bin" ]] && export PATH="$PATH:$HOME/.docker/bin"
+
+{% endif -%}
+# shellcheck source=/dev/null
+[[ -f "$HOME/.bashrc" ]] && . "$HOME/.bashrc"

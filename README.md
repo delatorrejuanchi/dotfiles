@@ -5,7 +5,7 @@ Personal configuration deployed from Git with
 
 ## Set up
 
-You need Git,
+You need Bash 5.1 or newer as your default shell, Git,
 a C toolchain and [mise](https://mise.jdx.dev/installing-mise.html).
 
 1. [Activate mise](https://mise.jdx.dev/cli/activate.html) in your current
@@ -17,6 +17,8 @@ a C toolchain and [mise](https://mise.jdx.dev/installing-mise.html).
 
 3. Run `dotfleet deploy` with the same options. Check that `dotfleet status`
    reports `clean`.
+
+Open a new terminal to load the shell configuration.
 
 ## Make changes
 
