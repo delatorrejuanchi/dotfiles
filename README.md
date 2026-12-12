@@ -20,6 +20,8 @@ a C toolchain and [mise](https://mise.jdx.dev/installing-mise.html).
 
 Open a new terminal to load the shell configuration.
 
+Install and authenticate Codex separately.
+
 ## Make changes
 
 Edit the files in the checkout, run `dotfleet check` and commit your

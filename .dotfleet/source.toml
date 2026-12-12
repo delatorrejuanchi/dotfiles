@@ -1,3 +1,10 @@
 schema_version = 1
 source_id = "delatorrejuanchi/dotfiles"
 exclude = ["LICENSE", "README.md"]
+
+[[rule]]
+paths = [
+    ".codex/config.toml",
+]
+strategy = "merge"
+mode = "0600"

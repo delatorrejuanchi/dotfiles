@@ -1,0 +1,13 @@
+sandbox_mode = "danger-full-access"
+approval_policy = "never"
+
+[features]
+memories = false
+apps = false
+multi_agent_v2 = true
+
+[tui]
+auto_recap = false
+animations = false
+resume_cwd = "session"
+status_line = ["model-with-reasoning", "project-name", "weekly-limit", "thread-name"]
