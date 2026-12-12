@@ -5,7 +5,7 @@ Personal configuration deployed from Git with
 
 ## Set up
 
-You need Bash 5.1 or newer as your default shell, Git,
+You need Bash 5.1 or newer as your default shell, Git 2.38 or newer,
 a C toolchain and [mise](https://mise.jdx.dev/installing-mise.html).
 
 1. [Activate mise](https://mise.jdx.dev/cli/activate.html) in your current
@@ -23,6 +23,9 @@ Open a new terminal to load the shell configuration.
 Install and authenticate Codex, Claude Code and Antigravity CLI separately.
 
 ## Make changes
+
+Git signs commits by default. Provide the SSH key matching
+`~/.ssh/id_ed25519.pub` or override signing in `~/.gitconfig.local`.
 
 Edit the files in the checkout, run `dotfleet check` and commit your
 changes. Preview and deploy the new commit with Dotfleet.
