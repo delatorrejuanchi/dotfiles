@@ -5,6 +5,7 @@ exclude = ["LICENSE", "README.md"]
 [[rule]]
 paths = [
     ".codex/config.toml",
+    ".claude/settings.json",
 ]
 strategy = "merge"
 mode = "0600"

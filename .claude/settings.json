@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "autoMemoryEnabled": false,
+  "cleanupPeriodDays": 60,
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
+  },
+  "permissions": {
+    "defaultMode": "bypassPermissions"
+  },
+  "disableClaudeAiConnectors": true,
+  "enableArtifact": false,
+  "tui": "fullscreen",
+  "voice": {
+    "enabled": true
+  },
+  "remoteControlAtStartup": true,
+  "agentPushNotifEnabled": true,
+  "showThinkingSummaries": true,
+  "switchModelsOnFlag": false,
+  "skipDangerousModePermissionPrompt": true,
+  "skillOverrides": {
+    "code-review": "user-invocable-only",
+    "security-review": "user-invocable-only",
+    "simplify": "user-invocable-only"
+  }
+}
