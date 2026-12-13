@@ -1,0 +1,16 @@
+[settings]
+idiomatic_version_file_enable_tools = ["rust"]
+
+[tools]
+fd = "latest"
+fzf = "latest"
+jq = "latest"
+lazygit = "latest"
+node = "lts"
+python = "latest"
+ripgrep = "latest"
+rust = { version = "stable", profile = "minimal", components = ["clippy", "rustfmt"] }
+uv = "latest"
+zoxide = "latest"
+
+"pypi:dotfleet" = { version = "latest", uvx_args = "--managed-python --python >=3.14" }
