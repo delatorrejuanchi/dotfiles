@@ -1,0 +1,3 @@
+schema_version = 1
+source_id = "delatorrejuanchi/dotfiles"
+exclude = ["LICENSE", "README.md"]
